@@ -15,30 +15,30 @@
   "funnel": [
     [
       "Listed today on Nasdaq, NYSE or NYSE American",
-      6022
+      6011
     ],
     [
       "Drug developer industry code (2834, 2836, 8731)",
-      679
+      680
     ],
     [
       "Still standing (not bought, delisted or wound down; still filing reports)",
-      668
+      670
     ],
     [
       "Burning cash in its latest fiscal year",
-      535
+      532
     ],
     [
       "Pre-revenue (revenue under $50M, or under a quarter of cash burned)",
-      446
+      444
     ],
     [
       "Still trading (has a current stock price)",
-      446
+      444
     ]
   ],
-  "screenedOn": "2026-11-18",
+  "screenedOn": "2026-12-04",
   "selected": [
     "PGEN",
     "VIR",
@@ -310,14 +310,12 @@
     "BHST",
     "BIAF",
     "BIVI",
-    "BKHA",
     "BLRX",
     "BOLD",
     "CALC",
     "CAPR",
     "CDT",
     "CELU",
-    "CING",
     "CLDI",
     "CLNN",
     "CMMB",
@@ -417,7 +415,6 @@
     "ORMP",
     "OSTX",
     "OVID",
-    "PASG",
     "PBM",
     "PCSA",
     "PDSB",
@@ -441,7 +438,6 @@
     "REVB",
     "RFL",
     "RKTO",
-    "RLYB",
     "RNAZ",
     "ROIV",
     "SBFM",
@@ -473,7 +469,11 @@
     "XLO",
     "XRTX",
     "XTLB",
-    "ZVRA"
+    "ZVRA",
+    "RMTX",
+    "OTLK",
+    "AVZO",
+    "NORD"
   ],
   "grandfathered": {
     "ARWR": "Market value above $5B",
@@ -2364,6 +2364,45 @@
         {
           "t": "IBO",
           "why": "acquired; delisted 2026-11-18"
+        }
+      ]
+    },
+    {
+      "date": "2026-12-04",
+      "added": [
+        {
+          "t": "RMTX",
+          "why": "meets the coverage rules"
+        },
+        {
+          "t": "OTLK",
+          "why": "meets the coverage rules"
+        },
+        {
+          "t": "AVZO",
+          "why": "meets the coverage rules"
+        },
+        {
+          "t": "NORD",
+          "why": "meets the coverage rules"
+        }
+      ],
+      "removed": [
+        {
+          "t": "BKHA",
+          "why": "no longer meets the coverage rules (not on the listed-companies list)"
+        },
+        {
+          "t": "CING",
+          "why": "delisted"
+        },
+        {
+          "t": "PASG",
+          "why": "no longer meets the coverage rules (not on the listed-companies list)"
+        },
+        {
+          "t": "RLYB",
+          "why": "no longer meets the coverage rules (not on the listed-companies list)"
         }
       ]
     }
